@@ -1,0 +1,45 @@
+# === Fichiers de compilation ===
+*.o
+*.a
+*.out
+*.dSYM/
+*.so
+*.exe
+
+# === Répertoires de build ===
+obj/
+bin/
+build/
+
+# === Binaire principal ===
+cub3d
+
+# === Éditeurs ===
+*~
+*.swp
+*.swo
+*.tmp
+.DS_Store
+
+# === macOS/Linux spécifiques ===
+.DS_Store
+__MACOSX/
+
+# === VS Code / IDE ===
+.vscode/
+*.code-workspace
+
+# === Logs ou fichiers temporaires ===
+*.log
+
+# === Sauvegardes ===
+*.bak
+*.old
+
+# === Minilibx compilé ===
+minilibx-linux/libmlx.a
+minilibx-linux/*.o
+
+# === Libft compilée ===
+libft1/libft.a
+libft1/*.o
